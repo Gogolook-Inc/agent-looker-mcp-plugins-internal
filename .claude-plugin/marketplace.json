@@ -1,0 +1,29 @@
+{
+  "name": "agent-looker-internal",
+  "owner": { "name": "Gogolook" },
+  "metadata": {
+    "description": "Agent Looker test builds for Gogolook and Agent Looker partners. Regular users: install from Gogolook-Inc/agent-looker-mcp-plugins instead."
+  },
+  "plugins": [
+    {
+      "name": "agent-looker-for-claude-cowork-staging",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Gogolook-Inc/agent-looker-mcp-plugins.git",
+        "path": "plugins/claude-cowork",
+        "ref": "staging"
+      },
+      "description": "Agent Looker for Claude Cowork — staging API (internal testing only)"
+    },
+    {
+      "name": "agent-looker-for-claude-cowork-develop",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Gogolook-Inc/agent-looker-mcp-plugins.git",
+        "path": "plugins/claude-cowork",
+        "ref": "develop"
+      },
+      "description": "Agent Looker for Claude Cowork — develop API (internal testing only)"
+    }
+  ]
+}
